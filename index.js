@@ -64,6 +64,9 @@ const authenticate = async (req, res, next) => {
   }
 };
 
+app.get("/",(req,res)=>{
+    res.send("Api is Working");
+})
 // Auth Routes
 app.post('/api/signup', async (req, res) => {
   try {
